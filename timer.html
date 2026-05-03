@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="animate-fadeIn">🍅 Pomodoro Timer</h1>
+        
+        <!-- Navigation Menu -->
+        <nav class="nav-menu animate-slideInLeft">
+            <a href="index.html" class="nav-link">Dashboard</a>
+            <a href="timer.html" class="nav-link active">Pomodoro Timer</a>
+            <a href="progress.html" class="nav-link">Progress Tracking</a>
+        </nav>
+
+        <!-- Timer Display -->
+        <div class="card animate-popUp">
+            <h2><i class="fas fa-stopwatch"></i> Focus Timer</h2>
+            
+            <div class="timer-display" id="timerDisplay">25:00</div>
+            
+            <div class="timer-controls">
+                <button onclick="startTimer()" class="btn btn-primary"><i class="fas fa-play"></i> Start</button>
+                <button onclick="pauseTimer()" class="btn btn-secondary"><i class="fas fa-pause"></i> Pause</button>
+                <button onclick="resetTimer()" class="btn btn-danger"><i class="fas fa-redo"></i> Reset</button>
+            </div>
+
+            <div style="text-align: center; margin-top: 20px;">
+                <p><strong><i class="fas fa-toggle-on"></i> Mode:</strong> <span id="timerMode">Study Time</span></p>
+                <p><strong><i class="fas fa-star"></i> Sessions Completed:</strong> <span id="sessionCount">0</span></p>
+            </div>
+        </div>
+
+        <!-- Timer Instructions -->
+        <div class="card animate-slideInRight">
+            <h2><i class="fas fa-question-circle"></i> How to Use the Pomodoro Technique</h2>
+            <ul style="line-height: 2; padding-left: 20px;">
+                <li><i class="fas fa-book"></i> <strong>Study Time (25 min):</strong> Focus on your subject without distractions</li>
+                <li><i class="fas fa-coffee"></i> <strong>Break Time (5 min):</strong> Take a short rest</li>
+                <li><i class="fas fa-sync"></i> <strong>Repeat:</strong> After 4 study sessions, take a longer break (15-30 min)</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="timer.js"></script>
+</body>
+</html>

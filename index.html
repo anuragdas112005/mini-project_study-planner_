@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="animate-fadeIn">📚 Study Planner Dashboard</h1>
+        
+        <!-- Navigation Menu -->
+        <nav class="nav-menu animate-slideInLeft">
+            <a href="index.html" class="nav-link active">Dashboard</a>
+            <a href="timer.html" class="nav-link">Pomodoro Timer</a>
+            <a href="progress.html" class="nav-link">Progress Tracking</a>
+        </nav>
+
+        <!-- Input Form Section -->
+        <div class="card animate-slideInLeft">
+            <h2><i class="fas fa-plus-circle"></i> Create Your Study Plan</h2>
+            
+            <div class="form-group">
+                <label for="subjectName"><i class="fas fa-book"></i> Subject Name:</label>
+                <input type="text" id="subjectName" placeholder="e.g., Mathematics">
+            </div>
+
+            <div class="form-group">
+                <label for="examDate"><i class="fas fa-calendar-alt"></i> Exam Date:</label>
+                <input type="date" id="examDate">
+            </div>
+
+            <div class="form-group">
+                <label for="totalHours"><i class="fas fa-clock"></i> Total Study Hours:</label>
+                <input type="number" id="totalHours" placeholder="e.g., 40" min="1">
+            </div>
+
+            <!-- Buttons -->
+            <div class="button-group">
+                <button onclick="generatePlan()" class="btn btn-primary animate-pulse"><i class="fas fa-magic"></i> Generate Plan</button>
+                <button onclick="resetForm()" class="btn btn-secondary"><i class="fas fa-redo"></i> Reset</button>
+            </div>
+        </div>
+
+        <!-- Result Display Section -->
+        <div id="resultSection" class="card hidden animate-fadeIn">
+            <h2><i class="fas fa-list-alt"></i> Your Study Plan</h2>
+            <div id="planResult"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
